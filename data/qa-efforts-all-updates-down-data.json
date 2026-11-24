@@ -1185,13 +1185,13 @@
   },
   "november2026": {
     "name": "November 2026",
-    "totalIssues": 166,
-    "totalChanges": 6,
+    "totalIssues": 195,
+    "totalChanges": 5,
     "byBaseAndTarget": {
       "1": {},
       "2": {},
       "3": {
-        "2": 4
+        "2": 3
       },
       "5": {
         "2": 1,
@@ -1204,15 +1204,11 @@
       "34": {}
     },
     "distribution": {
-      "2": 123,
-      "3": 43
+      "2": 145,
+      "3": 49,
+      "5": 1
     },
     "keys": [
-      {
-        "key": "OPT-248382",
-        "from": 3,
-        "to": 2
-      },
       {
         "key": "OPT-248202",
         "from": 5,
