@@ -1185,7 +1185,7 @@
   },
   "november2026": {
     "name": "November 2026",
-    "totalIssues": 195,
+    "totalIssues": 225,
     "totalChanges": 5,
     "byBaseAndTarget": {
       "1": {},
@@ -1204,9 +1204,10 @@
       "34": {}
     },
     "distribution": {
-      "2": 145,
-      "3": 49,
-      "5": 1
+      "1": 1,
+      "2": 157,
+      "3": 64,
+      "5": 3
     },
     "keys": [
       {

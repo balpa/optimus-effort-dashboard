@@ -1,5 +1,5 @@
 QA Efforts Analysis Report (QA tasks - 1/2/3/5/8/13/17/21/34→higher)
-Generated: 2026-11-24T20:27:39.744Z
+Generated: 2026-11-26T19:17:09.932Z
 
 ============================================================
 March 2025
@@ -522,16 +522,18 @@ From 3 points (3 changes):
 ============================================================
 November 2026
 ============================================================
-Total Issues: 195
-Total QA Efforts Increases: 11
+Total Issues: 225
+Total QA Efforts Increases: 16
 
 From 1 points (2 changes):
   1 → 2: 2 changes
     Keys: OPT-247960, OPT-247375
 
-From 2 points (8 changes):
-  2 → 3: 8 changes
-    Keys: OPT-248608, OPT-248471, OPT-248355, OPT-248008, OPT-247389, OPT-246761, OPT-246746, OPT-246408
+From 2 points (13 changes):
+  2 → 3: 12 changes
+    Keys: OPT-248765, OPT-248703, OPT-248608, OPT-248605, OPT-248598, OPT-248471, OPT-248355, OPT-248008, OPT-247389, OPT-246761, OPT-246746, OPT-246408
+  2 → 5: 1 changes
+    Keys: OPT-248082
 
 From 3 points (1 changes):
   3 → 5: 1 changes
@@ -1034,19 +1036,21 @@ October 2026:
 
 
 November 2026:
-  Total Issues: 195
+  Total Issues: 225
 
   QA Efforts Distribution:
-    2 points: 145 (74.4%)
-    3 points: 49 (25.1%)
-    5 points: 1 (0.5%)
+    1 points: 1 (0.4%)
+    2 points: 157 (69.8%)
+    3 points: 64 (28.4%)
+    5 points: 3 (1.3%)
 
   QA Efforts Changes:
-  Total Changes: 11
+  Total Changes: 16
   From 1: 2
     1 → 2: 2
-  From 2: 8
-    2 → 3: 8
+  From 2: 13
+    2 → 3: 12
+    2 → 5: 1
   From 3: 1
     3 → 5: 1
 
@@ -1076,13 +1080,13 @@ July 2026: 2.49
 August 2026: 2.71
 September 2026: 2.40
 October 2026: 2.42
-November 2026: 2.27
+November 2026: 2.32
 
 ============================================================
 SUMMARY
 ============================================================
 
-Total Issues Across All Months: 3088
-Total QA Efforts Increases: 569
-Average QA Efforts Increase Rate: 18.43%
+Total Issues Across All Months: 3118
+Total QA Efforts Increases: 574
+Average QA Efforts Increase Rate: 18.41%
 Overall Average QA Efforts: 3.68
