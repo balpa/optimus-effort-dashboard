@@ -1,5 +1,5 @@
 Story Point Analysis Report (1/2/3/5/8/13/17/21/34→lower)
-Generated: 2026-11-26T19:09:02.873Z
+Generated: 2026-11-28T17:36:29.185Z
 
 ============================================================
 March 2025
@@ -550,7 +550,7 @@ From 13 points (1 changes):
 ============================================================
 November 2026
 ============================================================
-Total Issues: 681
+Total Issues: 710
 Total Story Point Decreases: 4
 
 From 2 points (1 changes):
@@ -1155,16 +1155,16 @@ October 2026:
     13 → 5: 1
 
 November 2026:
-  Total Issues: 681
+  Total Issues: 710
 
   Story Point Distribution:
     0 points: 2 (0.3%)
-    1 points: 45 (6.6%)
-    2 points: 245 (36.0%)
-    3 points: 232 (34.1%)
-    5 points: 116 (17.0%)
-    8 points: 34 (5.0%)
-    13 points: 5 (0.7%)
+    1 points: 49 (6.9%)
+    2 points: 249 (35.1%)
+    3 points: 245 (34.5%)
+    5 points: 122 (17.2%)
+    8 points: 34 (4.8%)
+    13 points: 7 (1.0%)
     21 points: 1 (0.1%)
     34 points: 1 (0.1%)
 
@@ -1181,7 +1181,7 @@ November 2026:
 ============================================================
 GRAND TOTALS
 ============================================================
-Total Issues: 15629
+Total Issues: 15658
 Total Changes: 468
 
 
