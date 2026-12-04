@@ -1185,7 +1185,7 @@
   },
   "november2026": {
     "name": "November 2026",
-    "totalIssues": 247,
+    "totalIssues": 251,
     "totalChanges": 5,
     "byBaseAndTarget": {
       "1": {},
@@ -1205,9 +1205,9 @@
     },
     "distribution": {
       "1": 1,
-      "2": 169,
-      "3": 72,
-      "5": 5
+      "2": 170,
+      "3": 74,
+      "5": 6
     },
     "keys": [
       {
@@ -1239,7 +1239,7 @@
   },
   "december2026": {
     "name": "December 2026",
-    "totalIssues": 5,
+    "totalIssues": 37,
     "totalChanges": 0,
     "byBaseAndTarget": {
       "1": {},
@@ -1253,7 +1253,9 @@
       "34": {}
     },
     "distribution": {
-      "2": 5
+      "1": 1,
+      "2": 29,
+      "3": 7
     },
     "keys": []
   }
