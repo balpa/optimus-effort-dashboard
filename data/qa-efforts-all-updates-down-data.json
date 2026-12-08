@@ -1185,7 +1185,7 @@
   },
   "november2026": {
     "name": "November 2026",
-    "totalIssues": 252,
+    "totalIssues": 257,
     "totalChanges": 5,
     "byBaseAndTarget": {
       "1": {},
@@ -1205,9 +1205,9 @@
     },
     "distribution": {
       "1": 1,
-      "2": 172,
-      "3": 73,
-      "5": 6
+      "2": 175,
+      "3": 74,
+      "5": 7
     },
     "keys": [
       {
@@ -1239,12 +1239,14 @@
   },
   "december2026": {
     "name": "December 2026",
-    "totalIssues": 50,
-    "totalChanges": 0,
+    "totalIssues": 68,
+    "totalChanges": 1,
     "byBaseAndTarget": {
       "1": {},
       "2": {},
-      "3": {},
+      "3": {
+        "2": 1
+      },
       "5": {},
       "8": {},
       "13": {},
@@ -1254,9 +1256,16 @@
     },
     "distribution": {
       "1": 1,
-      "2": 40,
-      "3": 9
+      "2": 41,
+      "3": 24,
+      "5": 2
     },
-    "keys": []
+    "keys": [
+      {
+        "key": "OPT-249644",
+        "from": 3,
+        "to": 2
+      }
+    ]
   }
 }
