@@ -253,7 +253,7 @@ Decreases by Transition:
 
 September 2026
 --------------------------------------------------------------------------------
-Total Issues: 776
+Total Issues: 777
 QA Efforts Decreases: 5
 Update Rate: 0.64%
 
@@ -275,23 +275,27 @@ Decreases by Transition:
 
 November 2026
 --------------------------------------------------------------------------------
-Total Issues: 807
-QA Efforts Decreases: 2
-Update Rate: 0.25%
+Total Issues: 809
+QA Efforts Decreases: 3
+Update Rate: 0.37%
 
 Decreases by Transition:
+  2 → 1: 1 issues
   3 → 1: 1 issues
   5 → 3: 1 issues
 
 December 2026
 --------------------------------------------------------------------------------
-Total Issues: 129
-QA Efforts Decreases: 0
-Update Rate: 0.00%
+Total Issues: 240
+QA Efforts Decreases: 1
+Update Rate: 0.42%
+
+Decreases by Transition:
+  8 → 5: 1 issues
 
 
 SUMMARY - ALL MONTHS
 ================================================================================
-Total Issues Analyzed: 15893
-Total QA Efforts Decreases: 190
+Total Issues Analyzed: 16007
+Total QA Efforts Decreases: 192
 Overall Update Rate: 1.20%
