@@ -3038,7 +3038,7 @@
   },
   "october2026": {
     "name": "October 2026",
-    "totalIssues": 926,
+    "totalIssues": 927,
     "totalChanges": 14,
     "byBaseAndTarget": {
       "1": {},
@@ -3063,7 +3063,7 @@
     },
     "distribution": {
       "1": 86,
-      "2": 370,
+      "2": 371,
       "3": 317,
       "5": 109,
       "8": 30,
@@ -3147,7 +3147,7 @@
   },
   "november2026": {
     "name": "November 2026",
-    "totalIssues": 813,
+    "totalIssues": 814,
     "totalChanges": 22,
     "byBaseAndTarget": {
       "1": {},
@@ -3178,7 +3178,7 @@
       "2": 274,
       "3": 280,
       "5": 141,
-      "8": 51,
+      "8": 52,
       "13": 14,
       "17": 1,
       "21": 1,
@@ -3299,8 +3299,8 @@
   },
   "december2026": {
     "name": "December 2026",
-    "totalIssues": 290,
-    "totalChanges": 6,
+    "totalIssues": 363,
+    "totalChanges": 7,
     "byBaseAndTarget": {
       "1": {},
       "2": {},
@@ -3308,7 +3308,7 @@
         "2": 4
       },
       "5": {
-        "3": 2
+        "3": 3
       },
       "8": {},
       "13": {},
@@ -3317,15 +3317,20 @@
       "34": {}
     },
     "distribution": {
-      "1": 50,
-      "2": 81,
-      "3": 104,
-      "5": 47,
-      "8": 8
+      "1": 57,
+      "2": 115,
+      "3": 126,
+      "5": 54,
+      "8": 11
     },
     "keys": [
       {
         "key": "OPT-250087",
+        "from": 5,
+        "to": 3
+      },
+      {
+        "key": "OPT-249905",
         "from": 5,
         "to": 3
       },
