@@ -1,5 +1,5 @@
 Story Point Analysis Report (1/2/3/5/8/13/17/21/34→higher)
-Generated: 2026-12-16T04:11:48.565Z
+Generated: 2026-12-17T15:42:43.670Z
 
 ============================================================
 March 2025
@@ -866,7 +866,7 @@ From 21 points (2 changes):
 ============================================================
 May 2026
 ============================================================
-Total Issues: 957
+Total Issues: 958
 Total Story Point Increases: 356
 
 From 1 points (38 changes):
@@ -1258,8 +1258,8 @@ From 13 points (1 changes):
 ============================================================
 November 2026
 ============================================================
-Total Issues: 814
-Total Story Point Increases: 272
+Total Issues: 815
+Total Story Point Increases: 273
 
 From 1 points (34 changes):
   1 → 2: 14 changes
@@ -1293,11 +1293,13 @@ From 3 points (90 changes):
   3 → 13: 3 changes
     Keys: OPT-249167, OPT-248520, OPT-247790
 
-From 5 points (19 changes):
+From 5 points (20 changes):
   5 → 8: 16 changes
     Keys: OPT-248923, OPT-248882, OPT-248433, OPT-248384, OPT-248336, OPT-248226, OPT-247996, OPT-247962, OPT-247736, OPT-247502, OPT-247449, OPT-247401, OPT-247248, OPT-246708, OPT-246608, OPT-246461
   5 → 13: 2 changes
     Keys: OPT-247767, OPT-247251
+  5 → 17: 1 changes
+    Keys: OPT-248563
   5 → 21: 1 changes
     Keys: OPT-246692
 
@@ -1309,32 +1311,34 @@ From 8 points (3 changes):
 ============================================================
 December 2026
 ============================================================
-Total Issues: 363
-Total Story Point Increases: 83
+Total Issues: 423
+Total Story Point Increases: 104
 
-From 1 points (10 changes):
-  1 → 2: 5 changes
-    Keys: OPT-250370, OPT-250195, OPT-249880, OPT-249866, OPT-249374
+From 1 points (13 changes):
+  1 → 2: 7 changes
+    Keys: OPT-250643, OPT-250370, OPT-250256, OPT-250195, OPT-249880, OPT-249866, OPT-249374
   1 → 3: 4 changes
     Keys: OPT-250060, OPT-249810, OPT-249624, OPT-249551
+  1 → 5: 1 changes
+    Keys: OPT-250386
   1 → 8: 1 changes
     Keys: OPT-249416
 
-From 2 points (43 changes):
-  2 → 3: 33 changes
-    Keys: OPT-250412, OPT-250405, OPT-250320, OPT-250263, OPT-250260, OPT-250251, OPT-250223, OPT-250003, OPT-249951, OPT-249774, OPT-249765, OPT-249763, OPT-249752, OPT-249667, OPT-249660, OPT-249658, OPT-249654, OPT-249653, OPT-249646, OPT-249637, OPT-249620, OPT-249606, OPT-249589, OPT-249572, OPT-249570, OPT-249526, OPT-249480, OPT-249461, OPT-249460, OPT-249422, OPT-249373, OPT-249343, OPT-249318
-  2 → 5: 10 changes
-    Keys: OPT-249917, OPT-249914, OPT-249861, OPT-249665, OPT-249562, OPT-249484, OPT-249472, OPT-249371, OPT-249342, OPT-249334
+From 2 points (52 changes):
+  2 → 3: 41 changes
+    Keys: OPT-250777, OPT-250715, OPT-250645, OPT-250481, OPT-250466, OPT-250446, OPT-250412, OPT-250405, OPT-250323, OPT-250320, OPT-250263, OPT-250260, OPT-250251, OPT-250223, OPT-250003, OPT-249951, OPT-249774, OPT-249766, OPT-249765, OPT-249763, OPT-249752, OPT-249667, OPT-249660, OPT-249658, OPT-249654, OPT-249653, OPT-249646, OPT-249637, OPT-249620, OPT-249606, OPT-249589, OPT-249572, OPT-249570, OPT-249526, OPT-249480, OPT-249461, OPT-249460, OPT-249422, OPT-249373, OPT-249343, OPT-249318
+  2 → 5: 11 changes
+    Keys: OPT-250187, OPT-249917, OPT-249914, OPT-249861, OPT-249665, OPT-249562, OPT-249484, OPT-249472, OPT-249371, OPT-249342, OPT-249334
 
-From 3 points (26 changes):
-  3 → 5: 22 changes
-    Keys: OPT-250489, OPT-250477, OPT-250339, OPT-250247, OPT-250206, OPT-250199, OPT-250140, OPT-250070, OPT-250061, OPT-250009, OPT-249974, OPT-249957, OPT-249820, OPT-249619, OPT-249615, OPT-249585, OPT-249567, OPT-249462, OPT-249460, OPT-249372, OPT-249331, OPT-249320
-  3 → 8: 4 changes
-    Keys: OPT-250394, OPT-249780, OPT-249561, OPT-249556
+From 3 points (34 changes):
+  3 → 5: 28 changes
+    Keys: OPT-250572, OPT-250513, OPT-250489, OPT-250477, OPT-250339, OPT-250247, OPT-250206, OPT-250199, OPT-250140, OPT-250095, OPT-250070, OPT-250061, OPT-250009, OPT-249974, OPT-249957, OPT-249820, OPT-249687, OPT-249639, OPT-249619, OPT-249615, OPT-249585, OPT-249567, OPT-249462, OPT-249460, OPT-249384, OPT-249372, OPT-249331, OPT-249320
+  3 → 8: 6 changes
+    Keys: OPT-250394, OPT-250383, OPT-250027, OPT-249780, OPT-249561, OPT-249556
 
-From 5 points (4 changes):
-  5 → 8: 4 changes
-    Keys: OPT-249991, OPT-249925, OPT-249859, OPT-249756
+From 5 points (5 changes):
+  5 → 8: 5 changes
+    Keys: OPT-250514, OPT-249991, OPT-249925, OPT-249859, OPT-249756
 
 
 
@@ -1993,15 +1997,15 @@ April 2026:
     21 → 218: 1
 
 May 2026:
-  Total Issues: 957
+  Total Issues: 958
 
   Story Point Distribution:
     No Story Points: 1 (0.1%)
     1 points: 62 (6.5%)
-    2 points: 341 (35.6%)
-    3 points: 234 (24.5%)
+    2 points: 342 (35.7%)
+    3 points: 234 (24.4%)
     5 points: 139 (14.5%)
-    8 points: 78 (8.2%)
+    8 points: 78 (8.1%)
     13 points: 41 (4.3%)
     17 points: 27 (2.8%)
     21 points: 18 (1.9%)
@@ -2278,22 +2282,22 @@ October 2026:
     13 → 17: 1
 
 November 2026:
-  Total Issues: 814
+  Total Issues: 815
 
   Story Point Distribution:
     0 points: 2 (0.2%)
     1 points: 48 (5.9%)
-    2 points: 274 (33.7%)
-    3 points: 280 (34.4%)
-    5 points: 141 (17.3%)
+    2 points: 274 (33.6%)
+    3 points: 281 (34.5%)
+    5 points: 140 (17.2%)
     8 points: 52 (6.4%)
     13 points: 14 (1.7%)
-    17 points: 1 (0.1%)
+    17 points: 2 (0.2%)
     21 points: 1 (0.1%)
     34 points: 1 (0.1%)
 
   Story Point Changes:
-  Total Changes: 272
+  Total Changes: 273
   From 1: 34
     1 → 2: 14
     1 → 3: 13
@@ -2310,43 +2314,46 @@ November 2026:
     3 → 5: 60
     3 → 8: 27
     3 → 13: 3
-  From 5: 19
+  From 5: 20
     5 → 8: 16
     5 → 13: 2
+    5 → 17: 1
     5 → 21: 1
   From 8: 3
     8 → 13: 3
 
 December 2026:
-  Total Issues: 363
+  Total Issues: 423
 
   Story Point Distribution:
-    1 points: 57 (15.7%)
-    2 points: 115 (31.7%)
-    3 points: 126 (34.7%)
-    5 points: 54 (14.9%)
-    8 points: 11 (3.0%)
+    No Story Points: 1 (0.2%)
+    1 points: 60 (14.2%)
+    2 points: 130 (30.7%)
+    3 points: 150 (35.5%)
+    5 points: 67 (15.8%)
+    8 points: 15 (3.5%)
 
   Story Point Changes:
-  Total Changes: 83
-  From 1: 10
-    1 → 2: 5
+  Total Changes: 104
+  From 1: 13
+    1 → 2: 7
     1 → 3: 4
+    1 → 5: 1
     1 → 8: 1
-  From 2: 43
-    2 → 3: 33
-    2 → 5: 10
-  From 3: 26
-    3 → 5: 22
-    3 → 8: 4
-  From 5: 4
-    5 → 8: 4
+  From 2: 52
+    2 → 3: 41
+    2 → 5: 11
+  From 3: 34
+    3 → 5: 28
+    3 → 8: 6
+  From 5: 5
+    5 → 8: 5
 
 ============================================================
 GRAND TOTALS
 ============================================================
-Total Issues: 16136
-Total Changes: 3329
+Total Issues: 16198
+Total Changes: 3351
 
 
 ============================================================
@@ -2970,21 +2977,23 @@ November 2026:
   From 5:
     5 → 8: OPT-248923, OPT-248882, OPT-248433, OPT-248384, OPT-248336, OPT-248226, OPT-247996, OPT-247962, OPT-247736, OPT-247502, OPT-247449, OPT-247401, OPT-247248, OPT-246708, OPT-246608, OPT-246461
     5 → 13: OPT-247767, OPT-247251
+    5 → 17: OPT-248563
     5 → 21: OPT-246692
   From 8:
     8 → 13: OPT-248946, OPT-247953, OPT-247401
 
 December 2026:
   From 1:
-    1 → 2: OPT-250370, OPT-250195, OPT-249880, OPT-249866, OPT-249374
+    1 → 2: OPT-250643, OPT-250370, OPT-250256, OPT-250195, OPT-249880, OPT-249866, OPT-249374
     1 → 3: OPT-250060, OPT-249810, OPT-249624, OPT-249551
+    1 → 5: OPT-250386
     1 → 8: OPT-249416
   From 2:
-    2 → 3: OPT-250412, OPT-250405, OPT-250320, OPT-250263, OPT-250260, OPT-250251, OPT-250223, OPT-250003, OPT-249951, OPT-249774, OPT-249765, OPT-249763, OPT-249752, OPT-249667, OPT-249660, OPT-249658, OPT-249654, OPT-249653, OPT-249646, OPT-249637, OPT-249620, OPT-249606, OPT-249589, OPT-249572, OPT-249570, OPT-249526, OPT-249480, OPT-249461, OPT-249460, OPT-249422, OPT-249373, OPT-249343, OPT-249318
-    2 → 5: OPT-249917, OPT-249914, OPT-249861, OPT-249665, OPT-249562, OPT-249484, OPT-249472, OPT-249371, OPT-249342, OPT-249334
+    2 → 3: OPT-250777, OPT-250715, OPT-250645, OPT-250481, OPT-250466, OPT-250446, OPT-250412, OPT-250405, OPT-250323, OPT-250320, OPT-250263, OPT-250260, OPT-250251, OPT-250223, OPT-250003, OPT-249951, OPT-249774, OPT-249766, OPT-249765, OPT-249763, OPT-249752, OPT-249667, OPT-249660, OPT-249658, OPT-249654, OPT-249653, OPT-249646, OPT-249637, OPT-249620, OPT-249606, OPT-249589, OPT-249572, OPT-249570, OPT-249526, OPT-249480, OPT-249461, OPT-249460, OPT-249422, OPT-249373, OPT-249343, OPT-249318
+    2 → 5: OPT-250187, OPT-249917, OPT-249914, OPT-249861, OPT-249665, OPT-249562, OPT-249484, OPT-249472, OPT-249371, OPT-249342, OPT-249334
   From 3:
-    3 → 5: OPT-250489, OPT-250477, OPT-250339, OPT-250247, OPT-250206, OPT-250199, OPT-250140, OPT-250070, OPT-250061, OPT-250009, OPT-249974, OPT-249957, OPT-249820, OPT-249619, OPT-249615, OPT-249585, OPT-249567, OPT-249462, OPT-249460, OPT-249372, OPT-249331, OPT-249320
-    3 → 8: OPT-250394, OPT-249780, OPT-249561, OPT-249556
+    3 → 5: OPT-250572, OPT-250513, OPT-250489, OPT-250477, OPT-250339, OPT-250247, OPT-250206, OPT-250199, OPT-250140, OPT-250095, OPT-250070, OPT-250061, OPT-250009, OPT-249974, OPT-249957, OPT-249820, OPT-249687, OPT-249639, OPT-249619, OPT-249615, OPT-249585, OPT-249567, OPT-249462, OPT-249460, OPT-249384, OPT-249372, OPT-249331, OPT-249320
+    3 → 8: OPT-250394, OPT-250383, OPT-250027, OPT-249780, OPT-249561, OPT-249556
   From 5:
-    5 → 8: OPT-249991, OPT-249925, OPT-249859, OPT-249756
+    5 → 8: OPT-250514, OPT-249991, OPT-249925, OPT-249859, OPT-249756
 
