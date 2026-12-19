@@ -1,5 +1,5 @@
 QA Efforts Analysis Report (QA tasks - 1/2/3/5/8/13/17/21/34→higher)
-Generated: 2026-12-17T15:55:43.731Z
+Generated: 2026-12-19T15:05:44.956Z
 
 ============================================================
 March 2025
@@ -543,22 +543,22 @@ From 3 points (5 changes):
 ============================================================
 December 2026
 ============================================================
-Total Issues: 167
-Total QA Efforts Increases: 31
+Total Issues: 185
+Total QA Efforts Increases: 34
 
 From 1 points (1 changes):
   1 → 2: 1 changes
     Keys: OPT-249400
 
-From 2 points (23 changes):
-  2 → 3: 19 changes
-    Keys: OPT-250693, OPT-250322, OPT-250295, OPT-250291, OPT-250282, OPT-250277, OPT-250231, OPT-250047, OPT-250046, OPT-250039, OPT-249860, OPT-249852, OPT-249757, OPT-249655, OPT-249644, OPT-249644, OPT-249600, OPT-249536, OPT-249529
+From 2 points (25 changes):
+  2 → 3: 21 changes
+    Keys: OPT-250940, OPT-250693, OPT-250625, OPT-250322, OPT-250295, OPT-250291, OPT-250282, OPT-250277, OPT-250231, OPT-250047, OPT-250046, OPT-250039, OPT-249860, OPT-249852, OPT-249757, OPT-249655, OPT-249644, OPT-249644, OPT-249600, OPT-249536, OPT-249529
   2 → 5: 4 changes
     Keys: OPT-250385, OPT-250307, OPT-249966, OPT-249329
 
-From 3 points (7 changes):
-  3 → 5: 7 changes
-    Keys: OPT-250216, OPT-249962, OPT-249708, OPT-249655, OPT-249626, OPT-249511, OPT-249333
+From 3 points (8 changes):
+  3 → 5: 8 changes
+    Keys: OPT-250794, OPT-250216, OPT-249962, OPT-249708, OPT-249655, OPT-249626, OPT-249511, OPT-249333
 
 
 
@@ -1077,23 +1077,23 @@ November 2026:
 
 
 December 2026:
-  Total Issues: 167
+  Total Issues: 185
 
   QA Efforts Distribution:
-    1 points: 1 (0.6%)
-    2 points: 99 (59.3%)
-    3 points: 52 (31.1%)
-    5 points: 15 (9.0%)
+    1 points: 1 (0.5%)
+    2 points: 112 (60.5%)
+    3 points: 56 (30.3%)
+    5 points: 16 (8.6%)
 
   QA Efforts Changes:
-  Total Changes: 31
+  Total Changes: 34
   From 1: 1
     1 → 2: 1
-  From 2: 23
-    2 → 3: 19
+  From 2: 25
+    2 → 3: 21
     2 → 5: 4
-  From 3: 7
-    3 → 5: 7
+  From 3: 8
+    3 → 5: 8
 
 
 
@@ -1122,13 +1122,13 @@ August 2026: 2.71
 September 2026: 2.40
 October 2026: 2.42
 November 2026: 2.37
-December 2026: 2.57
+December 2026: 2.56
 
 ============================================================
 SUMMARY
 ============================================================
 
-Total Issues Across All Months: 3317
-Total QA Efforts Increases: 612
-Average QA Efforts Increase Rate: 18.45%
+Total Issues Across All Months: 3335
+Total QA Efforts Increases: 615
+Average QA Efforts Increase Rate: 18.44%
 Overall Average QA Efforts: 3.63
