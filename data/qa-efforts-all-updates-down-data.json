@@ -1239,7 +1239,7 @@
   },
   "december2026": {
     "name": "December 2026",
-    "totalIssues": 185,
+    "totalIssues": 206,
     "totalChanges": 2,
     "byBaseAndTarget": {
       "1": {},
@@ -1258,9 +1258,9 @@
     },
     "distribution": {
       "1": 1,
-      "2": 112,
-      "3": 56,
-      "5": 16
+      "2": 120,
+      "3": 66,
+      "5": 19
     },
     "keys": [
       {
